@@ -419,3 +419,26 @@ body.lb-open{overflow:hidden}
 .coming-soon .kicker{display:block;color:var(--gold-light);font-size:.9rem;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
 .prose .coming-soon h2{margin:8px 0 6px;color:#fff;font-size:clamp(1.8rem,4vw,2.6rem)}
 .prose .coming-soon p{margin:0;color:#cfe3d8}
+
+/* events gallery carousel (photos load from Google Drive) */
+.event-gallery{margin:8px 0 10px}
+.eg-tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin:16px 0 6px;scrollbar-width:thin}
+.eg-tabs button{flex:none;border:1px solid var(--line);background:#fff;color:var(--green);padding:8px 16px;border-radius:999px;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;white-space:nowrap}
+.eg-tabs button:hover{border-color:var(--gold)}
+.eg-tabs button[aria-selected="true"]{background:var(--green);color:#fff;border-color:var(--green)}
+.eg-stage{position:relative;display:flex;align-items:center;justify-content:center;background:#0d1f18;border-radius:20px;min-height:320px;padding:14px 64px}
+.prose .eg-stage figure{margin:0;width:100%}
+.prose .eg-stage figure img{display:block;margin:0 auto;max-width:100%;max-height:min(70vh,640px);width:auto;border:0;border-radius:10px;background:#122b21}
+.eg-stage.loading figure img{opacity:.35}
+.eg-stage figcaption{color:#d8e8df;font-size:.9rem;text-align:center;margin-top:10px}
+.eg-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:#ffffff26;color:#fff;font-size:1.9rem;line-height:1;cursor:pointer;display:grid;place-items:center}
+.eg-nav:hover,.eg-nav:focus-visible{background:#ffffff4d;outline:2px solid #fff}
+.eg-prev{left:10px}.eg-next{right:10px}
+.eg-error{position:absolute;inset:auto 14px 14px 14px;margin:0;background:#fff;border-radius:10px;padding:10px 14px;font-size:.9rem}
+.eg-thumbs{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 6px;scrollbar-width:thin}
+.eg-thumbs button{flex:none;width:92px;height:68px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:#122b21;cursor:pointer;opacity:.7}
+.eg-thumbs button[aria-current="true"]{border-color:var(--gold);opacity:1}
+.eg-thumbs button:hover{opacity:1}
+.prose .eg-thumbs img{width:100%;height:100%;object-fit:cover;display:block;border:0;border-radius:0;max-height:none}
+.eg-more{margin:10px 0 0}
+@media(max-width:600px){.eg-stage{padding:10px 10px 64px;min-height:260px}.eg-nav{top:auto;bottom:8px;transform:none}.eg-prev{left:calc(50% - 56px)}.eg-next{right:calc(50% - 56px)}}
