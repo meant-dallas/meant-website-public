@@ -357,3 +357,9 @@ body.lb-open{overflow:hidden}
 .prose .xlink{margin:0 0 18px;padding:10px 16px;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;background:#fff;color:var(--muted)}
 .prose .xlink a{font-weight:700;color:var(--green);text-decoration:none;margin-left:4px}
 .prose .xlink a:hover{text-decoration:underline}
+
+/* sponsors: two columns on desktop, one on phones */
+.prose .sponsor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start;margin:18px 0}
+.prose .sponsor-grid figure{margin:0}
+.prose .sponsor-grid figure img{width:100%;max-height:none;height:auto}
+@media(max-width:700px){.prose .sponsor-grid{grid-template-columns:1fr}}
