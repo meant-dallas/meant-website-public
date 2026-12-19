@@ -499,3 +499,47 @@ body.lb-open{overflow:hidden}
 @media(max-width:980px){.act-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.act-grid{grid-template-columns:1fr}.room-stage{height:clamp(480px,78vh,620px)}.os{border-width:8px;border-radius:18px}
   .os-win{left:3%;right:3%;width:auto;top:4%}.os-body{flex-direction:column}.prose .os-body img{width:100%;height:150px}.os-icons{grid-template-columns:repeat(3,1fr)}}
+
+/* ===== Gray theme: the big bands use the gray of the current meant.org (#d5d5d5) instead of dark green.
+   Green stays as the accent (buttons, headings, links). Delete this block to go back to the green bands. ===== */
+:root{--gray:#d5d5d5;--gray-2:#c6c6c6;--gray-3:#e3e3e3;--on-gray:#1d2b26;--on-gray-soft:#46564f;--gold-dk:#8a6414}
+.announcement{background:var(--gray-2);color:var(--on-gray)}.announcement a{color:var(--green)}
+.hero,.search-hero{background:linear-gradient(160deg,var(--gray-3) 0%,var(--gray) 55%,var(--gray-2) 100%);color:var(--on-gray)}
+.hero-bg .tech{color:var(--green);opacity:.1}.hero-bg .tech-soft{color:var(--green);opacity:.08}
+.wordmark strong{color:var(--green)}.wordmark strong i{color:var(--gold)}
+.search-hero .tagline{color:var(--on-gray-soft)}.search-hero .malayalam,.malayalam{color:var(--green)}
+.search-field{box-shadow:0 10px 30px #0000002e}
+.chip{border:1px solid #0b3d2e40;background:#ffffffb3;color:var(--green);backdrop-filter:none}
+.chip:hover{background:#fff;border-color:var(--gold)}
+.hint{color:var(--on-gray-soft)}.hint kbd{background:#fff;border-color:#0b3d2e30;color:var(--on-gray)}
+.eyebrow{color:var(--gold-dk)}.hero h1 em{color:var(--gold-dk)}.hero p.lead{color:var(--on-gray-soft)}
+.page-hero{background:linear-gradient(160deg,var(--gray-3) 0%,var(--gray) 60%,var(--gray-2) 100%);color:var(--on-gray)}
+.page-hero svg.bg{color:var(--green);opacity:.07}
+.page-hero .crumbs{color:var(--on-gray-soft)}.page-hero .crumbs a{color:var(--green);font-weight:700}
+.page-hero h1{color:var(--green)}.page-hero p.sub{color:var(--on-gray-soft)}
+.activities-section{background:var(--gray);color:var(--on-gray)}
+.activities-section .bg{color:var(--green);opacity:.06}
+.activities-section h2{color:var(--green)}.activities-section .kicker{color:var(--gold-dk)}
+.activities-section .section-head p{color:var(--on-gray-soft)}.activities-section .text-link{color:var(--green)}
+.activity-card{background:#fff;border:1px solid #00000014;backdrop-filter:none}
+.activity-card:hover{background:#fff;box-shadow:var(--shadow)}
+.activity-card h3{color:var(--green)}.activity-card p{color:var(--muted)}.activity-card span.tag{color:var(--gold-dk)}
+.join-panel{background:var(--gray);color:var(--on-gray);border:2px solid var(--gold)}
+.join-panel .bg{color:var(--green);opacity:.07}
+.join-panel h2{color:var(--green)}.join-panel p{color:var(--on-gray-soft)}.join-panel .eyebrow{color:var(--gold-dk)}
+footer{background:var(--gray);color:var(--on-gray-soft)}
+.footer-brand .brand strong{color:var(--green)}.footer-brand .brand small,.footer-brand p{color:var(--on-gray-soft)}
+footer h3{color:var(--green)}.footer-links{color:var(--on-gray-soft)}.footer-links a:hover{color:var(--green);text-decoration:underline}
+.footer-bottom{border-top-color:#00000026;color:var(--on-gray-soft)}
+.footer-brand a[href^=mailto],.footer-brand a[href^=tel]{color:var(--green);font-weight:600}
+.footer-social a{border-color:#0b3d2e40;background:#fff;color:var(--green)}.footer-social a:hover,.footer-social a:focus-visible{background:var(--gold-light)}
+@media(min-width:900px){
+  .contact-side{background:var(--gray);color:var(--on-gray);border-color:var(--gold)}
+  .prose .contact-side h2{color:var(--green)}.prose .contact-side>p{color:var(--on-gray-soft)}
+  .contact-side .s-card{background:#fff;border-color:#00000018;color:var(--on-gray)}
+  .prose .contact-side a.s-card:hover{color:var(--green);background:var(--gray-3)}
+  .contact-side .s-card small{color:var(--muted)}
+}
+.prose .coming-soon{background:var(--gray);color:var(--on-gray)}
+.coming-soon .kicker{color:var(--gold-dk)}.prose .coming-soon h2{color:var(--green)}.prose .coming-soon p{color:var(--on-gray-soft)}
+.toast{background:var(--on-gray)}
