@@ -22,7 +22,7 @@
   function openWin(i,from){
     var c=cards[i];lastIcon=from||lastIcon;
     win.querySelector('.os-title span').textContent=c.dataset.title+'.txt';
-    var im=win.querySelector('img');im.src=c.dataset.img;im.alt=c.dataset.title;
+    var im=win.querySelector('img');im.src=c.dataset.img;im.alt=c.dataset.title;im.style.objectPosition=c.dataset.pos||'50% 50%';
     win.querySelector('.os-text').innerHTML='<h3></h3>'+c.querySelector('.act-text').innerHTML;
     win.querySelector('.os-text h3').textContent=c.dataset.title;
     win.hidden=false;[].forEach.call(icons.children,function(b,k){b.setAttribute('aria-pressed',String(k===i))});
@@ -111,9 +111,9 @@
   function drawScreen(){
     sx.fillStyle='#0b6b5a';sx.fillRect(0,0,512,384);
     sx.fillStyle='#ffffff10';for(var y=0;y<384;y+=4)sx.fillRect(0,y,512,1);
-    for(var i=0;i<10;i++){var cx=34+(i%5)*96,cy=34+Math.floor(i/5)*92;sx.fillStyle=COLORS[i];rr(sx,cx,cy,52,52,8);sx.fill();
-      sx.fillStyle='#fff';sx.font='22px system-ui';sx.textAlign='center';sx.fillText(cards[i]?cards[i].dataset.icon||'★':'',cx+26,cy+35);
-      sx.font='600 11px system-ui';sx.fillText(cards[i]?cards[i].dataset.title.replace('MEANT ','').slice(0,14):'',cx+26,cy+70)}
+    for(var i=0;i<Math.min(cards.length,12);i++){var cx=22+(i%6)*82,cy=30+Math.floor(i/6)*100;sx.fillStyle=COLORS[i%COLORS.length];rr(sx,cx,cy,50,50,8);sx.fill();
+      sx.fillStyle='#fff';sx.font='22px system-ui';sx.textAlign='center';sx.fillText(cards[i].dataset.icon||'★',cx+25,cy+34);
+      sx.font='600 11px system-ui';sx.fillText(cards[i].dataset.title.replace('MEANT ','').slice(0,13),cx+25,cy+70)}
     sx.fillStyle='#c9c4b6';sx.fillRect(0,352,512,32);sx.fillStyle='#0b3d2e';sx.font='800 16px system-ui';sx.textAlign='left';sx.fillText('▣ MEANT',10,374);
     sx.font='600 14px system-ui';sx.fillText('Click to sit down  ▮',330,374);
     scrT.needsUpdate=true;
