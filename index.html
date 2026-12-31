@@ -402,7 +402,7 @@ $('#search-form').addEventListener('submit', e => {
   if(results.length) go(results[Math.max(active,0)]); else render();
 });
 $('#clear').addEventListener('click', () => {q.value=''; render(); q.focus()});
-document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {q.value=c.dataset.q; render(); q.focus()}));
+document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {q.value=c.dataset.q; render(); $('#search-form').requestSubmit()}));
 document.addEventListener('click', e => {if(!e.target.closest('.searchbox')) close()});
 document.addEventListener('keydown', e => {
   if(e.key==='/' && document.activeElement!==q && !/input|textarea/i.test(document.activeElement.tagName)){e.preventDefault(); q.focus()}
