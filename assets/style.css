@@ -567,3 +567,9 @@ footer h3{color:var(--green)}.footer-links{color:var(--on-gray-soft)}.footer-lin
 .prose .gallery.art{display:block;max-width:680px;margin:0 0 8px;columns:auto}
 .prose .gallery.art figure{width:100%;max-width:none;margin:0}
 .prose .gallery.art img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+
+/* Home: "Coming soon 2027 events" line above the Browse button */
+.soon-2027{display:flex;align-items:center;justify-content:center;gap:10px;margin:22px 0 -6px;font-weight:800;font-size:1.05rem;color:var(--green)}
+.soon-2027 .soon-tag{background:var(--gold);color:#3a2a00;border-radius:999px;padding:4px 12px;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+.soon-2027 a{color:var(--green);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.soon-2027 a:hover{text-decoration-thickness:2px}
